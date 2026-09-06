@@ -20,6 +20,7 @@ BuildRequires:  python-gobject3
 BuildRequires:  python%{pyver}dist(psutil)
 BuildRequires:  pkgconfig(python) python
 BuildRequires:  pkgconfig(gtk+-3.0)
+BuildRequires:  pkgconfig(libxfce4ui-2)
 Requires:	python3dist(pygobject)
 
 %description
