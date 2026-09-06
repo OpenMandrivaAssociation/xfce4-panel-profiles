@@ -4,7 +4,7 @@
 
 Name:		xfce4-panel-profiles
 Summary:	Simple application to manage Xfce panel layouts
-Version:	1.0.15
+Version:	1.1.1
 Release:	1
 License:	GPLv3
 Group:		Graphical desktop/Xfce
@@ -12,10 +12,7 @@ Url:		https://git.xfce.org/apps/xfce4-panel-profiles/about/
 Source0:	https://archive.xfce.org/src/apps/xfce4-panel-profiles/%{url_ver}/xfce4-panel-profiles-%{version}.tar.bz2
 #Patch0:		libxfce4ui.patch
 BuildArch:	noarch
-BuildRequires:	autoconf
-BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
+BuildRequires:	meson
 BuildRequires:	make
 BuildRequires:	intltool
 BuildRequires:  pkgconfig(pygobject-3.0)
@@ -33,13 +30,11 @@ panel layouts.
 %autosetup -p1
 
 %build
-./configure \
-	--prefix=%{_prefix} \
-	--python=python3
-%make_build
+%meson
+%meson_build
 
 %install
-%make_install
+%meson_install
 
 #handle docs in files section
 rm -rf %{buildroot}%{_docdir}
