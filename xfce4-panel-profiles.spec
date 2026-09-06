@@ -16,6 +16,9 @@ BuildRequires:	meson
 BuildRequires:	make
 BuildRequires:	intltool
 BuildRequires:  pkgconfig(pygobject-3.0)
+BuildRequires:  python-gobject3
+BuildRequires:  python%{pyver}dist(psutil)
+BuildRequires:  pkgconfig(python) python
 Requires:	python3dist(pygobject)
 
 %description
