@@ -5,10 +5,10 @@
 Name:		xfce4-panel-profiles
 Summary:	Simple application to manage Xfce panel layouts
 Version:	1.1.1
-Release:	1
+Release:	2
 License:	GPLv3
 Group:		Graphical desktop/Xfce
-Url:		https://git.xfce.org/apps/xfce4-panel-profiles/about/
+Url:		https://gitlab.xfce.org/apps/xfce4-panel-profiles
 Source0:	https://archive.xfce.org/src/apps/xfce4-panel-profiles/%{url_ver}/xfce4-panel-profiles-%{version}.tar.bz2
 #Patch0:		libxfce4ui.patch
 BuildArch:	noarch
